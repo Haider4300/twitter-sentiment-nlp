@@ -33,7 +33,7 @@ nlp-engineering/
 └── README.md            # Documentation
 ```
 
-## Modules
+## Modules:
 
 ### Labs/utils.py
 
